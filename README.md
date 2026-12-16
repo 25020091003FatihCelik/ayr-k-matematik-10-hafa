@@ -1,2 +1,2 @@
-# ayr-k-matematik-10-hafa
+Ayrık Yapılar – 10. Hafta: Algoritmalar ve Akış DiyagramlarıAlgoritma kurgusu, akış diyagramları, sözde kod (pseudocode), ikili arama (binary search) ve ikinci dereceden denklem kök bulma problemine ait haftalık çalışma notları ve çözümleri eklendi.   Kapsam: Değişken & adım kurgusu, akış şemaları, döngüler ve koşullu akışlarUygulamalar: İkili arama pseudocode, pozitif/negatif sayı kontrolü, $\Delta$ ile kök hesabı, çarpma algoritması ve diyagramı# ayr-k-matematik-10-hafa
 ayrık-matematik-10-hafa
